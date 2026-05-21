@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Two-Sided Color Picker Page</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+    }
+    .side {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end; /* place picker at bottom */
+      align-items: center;
+      transition: background-color 0.2s ease-in;
+    }
+    .picker {
+      margin: 20px;
+    }
+    h1{
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: white;
+        text-align: center;
+        margin: 20px 0px;
+        font-style: italic;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .container{
+        flex: 1;
+        display: flex;
+    }
+  </style>
+</head>
+<body>
+   <h1>COLOUR CHECKER</h1> 
+  <div class="container">
+    <div class="side" id="leftSide">
+    <input type="color" class="picker" id="leftPicker">
+  </div>
+  <div class="side" id="rightSide">
+    <input type="color" class="picker" id="rightPicker">
+  </div>
+  </div>
+</body>
+<script src="./script.js"></script>
+</html>
